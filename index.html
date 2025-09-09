@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>training</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="https://unpkg.com/scrollreveal@4"></script>
+</head>
+<body class="bg-[radial-gradient(ellipse_at_right,_var(--tw-gradient-stops))] from-sky-400 to-indigo-900 text-white">
+  <div class="min-h-screen px-6 py-3 flex flex-col gap-10 md:px-10 lg:px-16 py-7">
+    <header class="flex justify-between">
+      <a href="" class="flex items-center">
+        <h1 class="text-white font-bold text-4xl">wfa.</h1>
+      </a>
+      <ul class="hidden lg:flex lg:items-center lg:gap-10 lg:font-medium">
+        <a href="#">locations</a>
+        <a href="#">offering</a>
+        <a href="#">pricing</a>
+        <a href="#">about us</a>
+      </ul>
+      <div class="hidden lg:flex lg:items-center lg:gap-10 lg:font-medium">
+        <a href="">log in</a>
+        <button class="bg-purple-900 px-2 py-1 font-medium rounded-md">register</button>
+      </div>
+      <div class="lg:hidden">
+        <i class="fa-solid fa-bars fa-2x"></i>
+      </div>
+    </header>
+
+    <main class="lg:flex">
+      <!-- Image Section -->
+      <div class="items-center justify-center lg:flex-1 lg:order-2 lg:justify-end image-transform">
+        <img src="wagan.jpg" alt="work any where" class="outline outline-white shadow-2xl shadow-black lg:h-600 lg:w-600 lg:rounded-full">
+      </div>
+
+      <!-- Text Section -->
+      <div class="space-y-6 mt-16 lg:flex-1 lg:order-1 lg:mt-32 text-transform">
+        <div class="text-7xl font-bold leading-tight">
+          <h1>lets switch</h1>
+          <h1>to remote</h1>
+        </div>
+        <p>
+          The company WFA engages in activities including car rentals, sales, and brokerage. 
+          WFA Motors is a leading company specializing in car sales, rentals, and brokerage 
+          services both locally and internationally. The company was founded with a clear 
+          mission: to ensure that customers have access to high-quality vehicles, affordable 
+          prices, and reliable services.
+        </p>
+        <form action="" class="flex flex-col gap-2 md:flex-row md:gap-0">
+          <input type="text" placeholder="so dhawoow" class="max-md:rounded-md md:rounded-l-md px-4 py-3 text-black"/>
+          <button class="bg-purple-900 px-4 py-3 md:rounded-r-md font-medium whitespace-nowrap">
+            enter your office
+          </button>
+        </form>
+        <div class="flex flex-col gap-4 py-8">
+          <p class="font-semibold">used by these companies:</p>
+          <ul class="flex gap-6">
+            <li><i class="fa-brands fa-facebook fa-2x"></i></li>
+            <li><i class="fa-brands fa-twitter fa-2x"></i></li>
+            <li><i class="fa-brands fa-airbnb fa-2x"></i></li>
+            <li><i class="fa-brands fa-apple fa-2x"></i></li>
+          </ul>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- ScrollReveal Script -->
+  <script>
+    const scrol = ScrollReveal({
+      reset: true,
+      duration: 2600,
+      distance: '60px'
+    });
+
+    scrol.reveal('.image-transform', { delay: 400, origin: 'top' });
+    scrol.reveal('.text-transform', { delay: 300, origin: 'left' });
+  </script>
+</body>
+</html>
+
